@@ -1,0 +1,166 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-serif: "Cormorant Garamond", "Songti SC", Georgia, serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --surface-bg: #09090b;
+    --surface-card: rgba(20, 20, 24, 0.78);
+    --surface-card-solid: #141418;
+    --surface-subtle: rgba(255, 255, 255, 0.04);
+    --surface-border: rgba(212, 175, 55, 0.16);
+    --surface-border-muted: rgba(255, 255, 255, 0.08);
+    --text-primary: #f4f4f5;
+    --text-secondary: #a1a1aa;
+    --accent-gold: #d4af37;
+    --accent-gold-soft: rgba(212, 175, 55, 0.14);
+  }
+
+  html.light {
+    --surface-bg: #f6f4ef;
+    --surface-card: rgba(255, 255, 255, 0.88);
+    --surface-card-solid: #ffffff;
+    --surface-subtle: rgba(28, 25, 23, 0.04);
+    --surface-border: rgba(154, 116, 50, 0.24);
+    --surface-border-muted: rgba(28, 25, 23, 0.10);
+    --text-primary: #18181b;
+    --text-secondary: #52525b;
+    --accent-gold: #9a7432;
+    --accent-gold-soft: rgba(154, 116, 50, 0.12);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--surface-bg);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Subtle luxury dot-grid backdrop */
+.atelier-grid {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.14) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+html.light .atelier-grid {
+  background-image: radial-gradient(rgba(154, 116, 50, 0.16) 1px, transparent 1px);
+}
+
+/* High-contrast typography overrides for Ivory Atelier light theme */
+html.light .text-amber-300,
+html.light .text-amber-200 {
+  color: #92400e;
+}
+html.light .text-emerald-400,
+html.light .text-emerald-300 {
+  color: #047857;
+}
+html.light .text-sky-400,
+html.light .text-sky-300 {
+  color: #0369a1;
+}
+html.light .text-orange-300 {
+  color: #c2410c;
+}
+html.light .text-rose-400 {
+  color: #be123c;
+}
+html.light .text-\[\#f3d98b\] {
+  color: #9a7432;
+}
+html.light .text-zinc-300 {
+  color: #27272a;
+}
+html.light .bg-black\/35 {
+  background-color: rgba(24, 24, 27, 0.06);
+}
+html.light .bg-black\/25,
+html.light .bg-black\/20 {
+  background-color: rgba(154, 116, 50, 0.05);
+}
+
+/* Magic UI Border Beam animation */
+@keyframes border-beam-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.border-beam-ring::before {
+  content: "";
+  position: absolute;
+  inset: -150%;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg,
+    transparent 290deg,
+    rgba(212, 175, 55, 0.9) 330deg,
+    rgba(254, 243, 199, 1) 348deg,
+    transparent 360deg
+  );
+  animation: border-beam-spin 6s linear infinite;
+}
+
+/* Pulse flow for SVG AnimatedBeam */
+@keyframes beam-dash {
+  to {
+    stroke-dashoffset: -120;
+  }
+}
+
+.animate-beam-dash {
+  stroke-dasharray: 10 14;
+  animation: beam-dash 3.2s linear infinite;
+}
+
+/* React Flow dark/light luxury theme adjustments */
+.react-flow__controls {
+  background: var(--surface-card-solid) !important;
+  border: 1px solid var(--surface-border) !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: transparent !important;
+  border-bottom: 1px solid var(--surface-border-muted) !important;
+  fill: var(--text-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+.react-flow__attribution {
+  opacity: 0.35;
+  font-size: 10px !important;
+}
+
+/* Custom thin scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.24);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.45);
+}

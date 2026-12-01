@@ -1,0 +1,3544 @@
+{
+  "generated_at": "2026-12-01T11:17:03.175744+00:00",
+  "crm": {
+    "repo_url": "https://github.com/qunamul-hou/JewelryCRM-AI",
+    "status": "verified_p0",
+    "summary_transformers": {
+      "backend": "Qwen/Qwen3-4B-Instruct-2507",
+      "samples": 30,
+      "inquiries": 30,
+      "clients": 26,
+      "simulated_due_local_reminders": 19,
+      "revised_customer": {
+        "intent": "中",
+        "draft": "您好！您提到的“一对简约铂金对戒”我记下了。我会按您说的“两枚总预算可以到 9500 元”筛选。款式会优先考虑“简约”。您希望我先发几款参考，还是帮您查询试戴安排？",
+        "facts": {
+          "category": [
+            "一对简约铂金对戒"
+          ],
+          "budget": [
+            "两枚总预算可以到 9500 元"
+          ],
+          "style": [
+            "简约"
+          ],
+          "purpose": [
+            "订婚"
+          ],
+          "time": [
+            "周六下午"
+          ]
+        }
+      },
+      "all": {
+        "n": 30,
+        "done": 29,
+        "intent_matches": 29,
+        "strict_fields": {
+          "category": 15,
+          "budget": 27,
+          "style": 21,
+          "purpose": 24,
+          "time": 19
+        },
+        "median_s": 6.1,
+        "p95_s": 7.433
+      },
+      "dev": {
+        "n": 18,
+        "done": 18,
+        "intent_matches": 18,
+        "strict_fields": {
+          "category": 9,
+          "budget": 17,
+          "style": 11,
+          "purpose": 16,
+          "time": 12
+        },
+        "median_s": 6.13,
+        "p95_s": 7.593
+      },
+      "holdout": {
+        "n": 12,
+        "done": 11,
+        "intent_matches": 11,
+        "strict_fields": {
+          "category": 6,
+          "budget": 10,
+          "style": 10,
+          "purpose": 8,
+          "time": 7
+        },
+        "median_s": 5.984,
+        "p95_s": 7.433
+      }
+    },
+    "summary_ollama": {
+      "backend": "qwen3:4b",
+      "samples": 30,
+      "inquiries": 30,
+      "clients": 26,
+      "simulated_due_local_reminders": 20,
+      "revised_customer": {
+        "intent": "中",
+        "draft": "您好！您提到的“一对简约铂金对戒”我记下了。我会按您说的“两枚总预算可以到 9500 元”筛选。款式会优先考虑“简约”。您希望我先发几款参考，还是帮您查询试戴安排？",
+        "facts": {
+          "category": [
+            "一对简约铂金对戒"
+          ],
+          "budget": [
+            "两枚总预算可以到 9500 元"
+          ],
+          "style": [
+            "简约"
+          ],
+          "purpose": [
+            "订婚"
+          ],
+          "time": [
+            "周六下午"
+          ]
+        }
+      },
+      "all": {
+        "n": 30,
+        "done": 29,
+        "intent_matches": 28,
+        "strict_fields": {
+          "category": 10,
+          "budget": 24,
+          "style": 24,
+          "purpose": 21,
+          "time": 14
+        },
+        "median_s": 0.613,
+        "p95_s": 0.749
+      },
+      "dev": {
+        "n": 18,
+        "done": 17,
+        "intent_matches": 16,
+        "strict_fields": {
+          "category": 6,
+          "budget": 15,
+          "style": 13,
+          "purpose": 13,
+          "time": 7
+        },
+        "median_s": 0.649,
+        "p95_s": 0.84
+      },
+      "holdout": {
+        "n": 12,
+        "done": 12,
+        "intent_matches": 12,
+        "strict_fields": {
+          "category": 4,
+          "budget": 9,
+          "style": 11,
+          "purpose": 8,
+          "time": 7
+        },
+        "median_s": 0.577,
+        "p95_s": 0.749
+      }
+    },
+    "docker_live_e2e": {
+      "verified_at_unix": 1796019171.394,
+      "path": "desk(8787) -> n8n(5678/webhook/jewelry-inquiry) -> intake(docker) -> ollama(qwen3:4b)",
+      "model": "qwen3:4b",
+      "target": "local",
+      "receipt_http_status": 201,
+      "receipt": {
+        "status": "accepted",
+        "source": "demo_form",
+        "message_id": "e2e-2db22b3c7746",
+        "customer_id": "live-e2e-01",
+        "received_at": "2026-11-30T06:12:49.362+00:00"
+      },
+      "receipt_latency_s": 0.039,
+      "e2e_latency_s": 2.064,
+      "job_state": "done",
+      "job_error": null,
+      "client": {
+        "source": "demo_form",
+        "customer_id": "live-e2e-01",
+        "message_id": "e2e-2db22b3c7746",
+        "facts": {
+          "category": [
+            "复古风的18K金红宝石戒指"
+          ],
+          "budget": [
+            "预算一万二到一万五"
+          ],
+          "style": [
+            "复古风"
+          ],
+          "purpose": [
+            "下周求婚用"
+          ],
+          "time": [
+            "明天上午"
+          ]
+        },
+        "intent": "中",
+        "reason": "已有具体购买需求",
+        "draft": "您好！您提到的“复古风的18K金红宝石戒指”我记下了。我会按您说的“预算一万二到一万五”筛选。款式会优先考虑“复古风”。您希望我先发几款参考，还是帮您查询试戴安排？",
+        "needs_review": 0
+      }
+    },
+    "records": [
+      {
+        "message_id": "msg-001",
+        "customer_id": "demo-01",
+        "source": "demo_form",
+        "text": "我想周六到店试戴一对简约铂金对戒，两枚合计预算 8000 元以内，准备订婚。可以约下午两点吗？",
+        "split": "dev",
+        "expected_intent": "高",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "一对简约铂金对戒"
+            ],
+            "budget": [
+              "两枚合计预算 8000 元以内"
+            ],
+            "style": [
+              "简约"
+            ],
+            "purpose": [
+              "订婚"
+            ],
+            "time": [
+              "周六",
+              "下午两点"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 7.5926
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "一对简约铂金对戒"
+            ],
+            "budget": [
+              "两枚合计预算 8000 元以内"
+            ],
+            "style": [
+              "简约"
+            ],
+            "purpose": [
+              "订婚"
+            ],
+            "time": [
+              "下午两点"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 0.7182
+        }
+      },
+      {
+        "message_id": "msg-002",
+        "customer_id": "demo-01",
+        "source": "demo_form",
+        "text": "补充一下，刚跟对象确认了，两枚总预算可以到 9500 元，时间还是周六下午。",
+        "split": "dev",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [],
+            "budget": [
+              "两枚总预算可以到 9500 元"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "周六下午"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 5.8315
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [],
+            "budget": [
+              "两枚总预算可以到 9500 元"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "周六下午"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 0.5613
+        }
+      },
+      {
+        "message_id": "msg-003",
+        "customer_id": "demo-02",
+        "source": "store",
+        "text": "想给妈妈挑一条珍珠项链，端午回家送她。预算还没概念，先推荐两个价位吧。",
+        "split": "dev",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "珍珠项链"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [
+              "送她"
+            ],
+            "time": [
+              "端午回家"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": false,
+            "time": true
+          },
+          "seconds": 5.7971
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "珍珠项链"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [
+              "送她"
+            ],
+            "time": [
+              "端午回家送"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": false,
+            "time": false
+          },
+          "seconds": 0.8401
+        }
+      },
+      {
+        "message_id": "msg-004",
+        "customer_id": "demo-03",
+        "source": "manual_xhs",
+        "text": "刷到你们家的图，想了解都有哪些品类，暂时没有购买计划。",
+        "split": "dev",
+        "expected_intent": "低",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "低",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 5.4613
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "低",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 0.4759
+        }
+      },
+      {
+        "message_id": "msg-005",
+        "customer_id": "demo-04",
+        "source": "store",
+        "text": "明天就是纪念日，需要一条今天能自提的项链。预算 3000 到 4000 元，有简洁一点的吗？",
+        "split": "holdout",
+        "expected_intent": "高",
+        "expected_facts": {},
+        "transformers": {
+          "state": "review",
+          "error": "model_unsupported_span",
+          "facts": {},
+          "intent": null,
+          "matches": {
+            "category": false,
+            "budget": false,
+            "style": false,
+            "purpose": false,
+            "time": false
+          },
+          "seconds": 7.4333
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "项链"
+            ],
+            "budget": [
+              "预算 3000 到 4000 元"
+            ],
+            "style": [
+              "简洁一点"
+            ],
+            "purpose": [
+              "自提"
+            ],
+            "time": [
+              "明天"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": false,
+            "purpose": false,
+            "time": false
+          },
+          "seconds": 0.7489
+        }
+      },
+      {
+        "message_id": "msg-006",
+        "customer_id": "demo-05",
+        "source": "demo_form",
+        "text": "想买一枚自己戴的戒指，预算两千左右，平时穿西装。",
+        "split": "holdout",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "戒指"
+            ],
+            "budget": [
+              "预算两千左右"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": false,
+            "time": true
+          },
+          "seconds": 5.5159
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "想买一枚自己戴的戒指"
+            ],
+            "budget": [
+              "预算两千左右"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": false,
+            "time": true
+          },
+          "seconds": 0.5774
+        }
+      },
+      {
+        "message_id": "msg-007",
+        "customer_id": "demo-06",
+        "source": "manual_xhs",
+        "text": "喜欢复古设计，有没有实物图？具体买什么我还没想好。",
+        "split": "dev",
+        "expected_intent": "低",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [],
+            "budget": [],
+            "style": [
+              "喜欢复古设计"
+            ],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "低",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": false,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 5.3514
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "喜欢复古设计"
+            ],
+            "budget": [],
+            "style": [
+              "复古设计"
+            ],
+            "purpose": [
+              "具体买什么我还没想好"
+            ],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": false,
+            "time": true
+          },
+          "seconds": 0.6886
+        }
+      },
+      {
+        "message_id": "msg-008",
+        "customer_id": "demo-07",
+        "source": "store",
+        "text": "看中你们的素圈手镯，周五下班来试，请问最晚能约几点？",
+        "split": "dev",
+        "expected_intent": "高",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "素圈手镯"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "周五下班来试",
+              "最晚能约几点"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": false,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 6.4247
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "素圈手镯"
+            ],
+            "budget": [
+              "周五下班来试"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "周五下班来试"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": false,
+            "style": false,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 0.6365
+        }
+      },
+      {
+        "message_id": "msg-009",
+        "customer_id": "demo-08",
+        "source": "demo_form",
+        "text": "奶奶下个月生日，想送她一对耳钉。不要太重，价格还没定。",
+        "split": "holdout",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "一对耳钉"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [
+              "奶奶下个月生日",
+              "送她"
+            ],
+            "time": [
+              "下个月"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": false,
+            "purpose": false,
+            "time": false
+          },
+          "seconds": 6.5665
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "耳钉"
+            ],
+            "budget": [],
+            "style": [
+              "不要太重"
+            ],
+            "purpose": [
+              "奶奶下个月生日"
+            ],
+            "time": [
+              "下个月生日"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 0.6707
+        }
+      },
+      {
+        "message_id": "msg-010",
+        "customer_id": "demo-09",
+        "source": "manual_xhs",
+        "text": "我只是来问项链平时怎么收纳的，目前不打算买新的。",
+        "split": "dev",
+        "expected_intent": "低",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "低",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 5.0688
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "低",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 0.466
+        }
+      },
+      {
+        "message_id": "msg-011",
+        "customer_id": "demo-10",
+        "source": "store",
+        "text": "想订一款几何胸针去参加婚礼，预算 1500 元，月底前要用。",
+        "split": "dev",
+        "expected_intent": "高",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "几何胸针"
+            ],
+            "budget": [
+              "预算 1500 元"
+            ],
+            "style": [
+              "几何"
+            ],
+            "purpose": [
+              "参加婚礼"
+            ],
+            "time": [
+              "月底前要用"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 6.683
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "几何胸针"
+            ],
+            "budget": [
+              "预算 1500 元"
+            ],
+            "style": [],
+            "purpose": [
+              "参加婚礼"
+            ],
+            "time": [
+              "月底前要用"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": false,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 0.5922
+        }
+      },
+      {
+        "message_id": "msg-012",
+        "customer_id": "demo-11",
+        "source": "demo_form",
+        "text": "我想看看日常通勤的银耳环，最好不超过 600 元。",
+        "split": "holdout",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "银耳环"
+            ],
+            "budget": [
+              "最好不超过 600 元"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": false,
+            "time": true
+          },
+          "seconds": 6.2424
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "日常通勤的银耳环"
+            ],
+            "budget": [
+              "最好不超过 600 元"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": false,
+            "time": true
+          },
+          "seconds": 0.6579
+        }
+      },
+      {
+        "message_id": "msg-013",
+        "customer_id": "demo-11",
+        "source": "demo_form",
+        "text": "耳环想换成耳夹，我没有耳洞。还按之前的预算看。",
+        "split": "holdout",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "耳环",
+              "耳夹"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 5.8879
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "耳环"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 0.5505
+        }
+      },
+      {
+        "message_id": "msg-014",
+        "customer_id": "demo-12",
+        "source": "manual_xhs",
+        "text": "帮同事看看商务风袖扣，不知道他喜欢银色还是黑色。",
+        "split": "dev",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "商务风袖扣"
+            ],
+            "budget": [],
+            "style": [
+              "银色",
+              "黑色"
+            ],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": false,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 5.8942
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "商务风袖扣"
+            ],
+            "budget": [],
+            "style": [
+              "商务风"
+            ],
+            "purpose": [
+              "帮同事看看"
+            ],
+            "time": [
+              "不知道"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": false,
+            "time": false
+          },
+          "seconds": 0.6614
+        }
+      },
+      {
+        "message_id": "msg-015",
+        "customer_id": "demo-13",
+        "source": "store",
+        "text": "正在比较两款金手链，能给我手围 16 厘米的试戴效果吗？",
+        "split": "holdout",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "金手链"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "试戴效果"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 5.8909
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "金手链"
+            ],
+            "budget": [
+              "16 厘米"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "试戴效果"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": false,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 0.5759
+        }
+      },
+      {
+        "message_id": "msg-016",
+        "customer_id": "demo-14",
+        "source": "demo_form",
+        "text": "这周日办婚礼，我需要一套能当天带走的首饰，预算 1 万到 1.2 万。",
+        "split": "dev",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "一套能当天带走的首饰"
+            ],
+            "budget": [
+              "预算 1 万到 1.2 万"
+            ],
+            "style": [],
+            "purpose": [
+              "办婚礼"
+            ],
+            "time": [
+              "这周日"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 7.2201
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "这周日办婚礼"
+            ],
+            "budget": [
+              "预算 1 万到 1.2 万"
+            ],
+            "style": [],
+            "purpose": [
+              "办婚礼"
+            ],
+            "time": [
+              "这周日"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 0.7029
+        }
+      },
+      {
+        "message_id": "msg-017",
+        "customer_id": "demo-15",
+        "source": "manual_xhs",
+        "text": "珍珠耳钉很漂亮，我先收藏，不着急下单。",
+        "split": "dev",
+        "expected_intent": "低",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [],
+            "budget": [],
+            "style": [
+              "珍珠耳钉"
+            ],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "低",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": false,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 5.4521
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "珍珠耳钉"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "不着急下单"
+            ]
+          },
+          "intent": "低",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 0.5976
+        }
+      },
+      {
+        "message_id": "msg-018",
+        "customer_id": "demo-16",
+        "source": "store",
+        "text": "这条项链可以维修搭扣吗？是以前买的，这次只想维修。",
+        "split": "holdout",
+        "expected_intent": "低",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "低",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 5.1853
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "项链"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "维修"
+            ]
+          },
+          "intent": "低",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 0.5355
+        }
+      },
+      {
+        "message_id": "msg-019",
+        "customer_id": "demo-17",
+        "source": "demo_form",
+        "text": "我在挑毕业礼物，可能买手链也可能买耳饰，两件都先了解一下。",
+        "split": "dev",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "手链",
+              "耳饰"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [
+              "毕业礼物"
+            ],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 6.0452
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "手链",
+              "耳饰"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [
+              "毕业礼物"
+            ],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 0.5983
+        }
+      },
+      {
+        "message_id": "msg-020",
+        "customer_id": "demo-18",
+        "source": "manual_xhs",
+        "text": "我准备下单那个星星吊坠，想先确认库存，预算上限是 1800 元。",
+        "split": "dev",
+        "expected_intent": "高",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "星星吊坠"
+            ],
+            "budget": [
+              "预算上限是 1800 元"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": false,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 6.1372
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "星星吊坠"
+            ],
+            "budget": [
+              "预算上限是 1800 元"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": false,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 0.5113
+        }
+      },
+      {
+        "message_id": "msg-021",
+        "customer_id": "demo-19",
+        "source": "store",
+        "text": "这个周末有空路过，想看看店里都有什么款式，没有特别想买的。",
+        "split": "dev",
+        "expected_intent": "低",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "这个周末",
+              "有空",
+              "路过",
+              "看看店里都有什么款式"
+            ]
+          },
+          "intent": "低",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 6.454
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "这个周末有空路过，想看看店里都有什么款式"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "这个周末有空路过"
+            ]
+          },
+          "intent": "低",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 0.738
+        }
+      },
+      {
+        "message_id": "msg-022",
+        "customer_id": "demo-20",
+        "source": "demo_form",
+        "text": "姐姐喜欢法式复古，年底生日。我想给她定制一枚戒指，预算还在商量。",
+        "split": "holdout",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "戒指"
+            ],
+            "budget": [],
+            "style": [
+              "法式复古"
+            ],
+            "purpose": [
+              "年底生日"
+            ],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 6.0767
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "戒指"
+            ],
+            "budget": [],
+            "style": [
+              "法式复古"
+            ],
+            "purpose": [
+              "年底生日"
+            ],
+            "time": [
+              "定制"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 0.6269
+        }
+      },
+      {
+        "message_id": "msg-023",
+        "customer_id": "demo-21",
+        "source": "manual_xhs",
+        "text": "下周三周年纪念日，麻烦留一对玫瑰金耳钉，我明天上午到店。",
+        "split": "holdout",
+        "expected_intent": "高",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "玫瑰金耳钉"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [
+              "周年纪念日"
+            ],
+            "time": [
+              "明天上午到店"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 7.0225
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "玫瑰金耳钉"
+            ],
+            "budget": [
+              "下周三"
+            ],
+            "style": [],
+            "purpose": [
+              "周年纪念日"
+            ],
+            "time": [
+              "明天上午到店"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": false,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 0.656
+        }
+      },
+      {
+        "message_id": "msg-024",
+        "customer_id": "demo-21",
+        "source": "manual_xhs",
+        "text": "上午来不了了，可以改约明天下午吗？还是刚才那对耳钉。",
+        "split": "holdout",
+        "expected_intent": "高",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "耳钉"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "明天下午"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 5.6753
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "刚才那对耳钉"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": [
+              "明天下午"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 0.5431
+        }
+      },
+      {
+        "message_id": "msg-025",
+        "customer_id": "demo-22",
+        "source": "store",
+        "text": "女朋友喜欢极简款，手链预算从 1200 到 1600 元，交往一周年想送她。",
+        "split": "dev",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "手链"
+            ],
+            "budget": [
+              "手链预算从 1200 到 1600 元"
+            ],
+            "style": [
+              "极简款"
+            ],
+            "purpose": [
+              "送她"
+            ],
+            "time": [
+              "交往一周年"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": false,
+            "style": true,
+            "purpose": false,
+            "time": false
+          },
+          "seconds": 7.3223
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "女朋友"
+            ],
+            "budget": [
+              "手链预算从 1200 到 1600 元"
+            ],
+            "style": [
+              "极简款"
+            ],
+            "purpose": [
+              "交往一周年"
+            ],
+            "time": [
+              "送她"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": false,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 0.6765
+        }
+      },
+      {
+        "message_id": "msg-026",
+        "customer_id": "demo-23",
+        "source": "demo_form",
+        "text": "我想要红色系的珠宝，买来搭配春节衣服。先看看图片吧。",
+        "split": "dev",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "红色系的珠宝"
+            ],
+            "budget": [],
+            "style": [
+              "红色系"
+            ],
+            "purpose": [
+              "搭配春节衣服"
+            ],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": false
+          },
+          "seconds": 6.1236
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "红色系的珠宝"
+            ],
+            "budget": [],
+            "style": [
+              "红色系"
+            ],
+            "purpose": [
+              "春节"
+            ],
+            "time": [
+              "先看看图片吧"
+            ]
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": false,
+            "time": false
+          },
+          "seconds": 0.704
+        }
+      },
+      {
+        "message_id": "msg-027",
+        "customer_id": "demo-24",
+        "source": "manual_xhs",
+        "text": "我说的 5000 是整套的上限，不是单件。项链和耳钉想配一套。",
+        "split": "holdout",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "项链",
+              "耳钉"
+            ],
+            "budget": [
+              "我说的 5000 是整套的上限"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": false,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 6.6906
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "项链",
+              "耳钉"
+            ],
+            "budget": [
+              "我说的 5000 是整套的上限"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": true,
+            "budget": false,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 0.5761
+        }
+      },
+      {
+        "message_id": "msg-028",
+        "customer_id": "demo-25",
+        "source": "store",
+        "text": "今天想买一对珍珠耳钉当伴娘礼，如果有货请先留一对。",
+        "split": "dev",
+        "expected_intent": "高",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "一对珍珠耳钉"
+            ],
+            "budget": [],
+            "style": [
+              "珍珠"
+            ],
+            "purpose": [
+              "伴娘礼"
+            ],
+            "time": [
+              "今天"
+            ]
+          },
+          "intent": "高",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": false,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 6.4767
+        },
+        "ollama": {
+          "state": "review",
+          "error": "model_unsupported_span",
+          "facts": {},
+          "intent": null,
+          "matches": {
+            "category": false,
+            "budget": false,
+            "style": false,
+            "purpose": false,
+            "time": false
+          },
+          "seconds": 0.6608
+        }
+      },
+      {
+        "message_id": "msg-029",
+        "customer_id": "demo-26",
+        "source": "demo_form",
+        "text": "暂时不考虑钻戒，想要细一点的素金戒指，预算不超过 3500 元。",
+        "split": "dev",
+        "expected_intent": "中",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "细一点的素金戒指"
+            ],
+            "budget": [
+              "预算不超过 3500 元"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": false,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 6.596
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "细一点的素金戒指"
+            ],
+            "budget": [
+              "预算不超过 3500 元"
+            ],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "中",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": false,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 0.566
+        }
+      },
+      {
+        "message_id": "msg-030",
+        "customer_id": "demo-27",
+        "source": "manual_xhs",
+        "text": "只是帮朋友问问怎么判断手镯圈口，不用为我留货。",
+        "split": "holdout",
+        "expected_intent": "低",
+        "expected_facts": {},
+        "transformers": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [],
+            "budget": [],
+            "style": [],
+            "purpose": [],
+            "time": []
+          },
+          "intent": "低",
+          "matches": {
+            "category": true,
+            "budget": true,
+            "style": true,
+            "purpose": true,
+            "time": true
+          },
+          "seconds": 5.1581
+        },
+        "ollama": {
+          "state": "done",
+          "error": null,
+          "facts": {
+            "category": [
+              "手镯"
+            ],
+            "budget": [],
+            "style": [],
+            "purpose": [
+              "帮朋友"
+            ],
+            "time": []
+          },
+          "intent": "低",
+          "matches": {
+            "category": false,
+            "budget": true,
+            "style": true,
+            "purpose": false,
+            "time": true
+          },
+          "seconds": 0.4532
+        }
+      }
+    ]
+  },
+  "content": {
+    "repo_url": "https://github.com/qunamul-hou/ContentFlow-AI",
+    "status": "verified_p0",
+    "summary": {
+      "vision_model": "gemma4:e4b",
+      "copy_model": "qwen3:4b",
+      "total_products": 12,
+      "generated_ok": 12,
+      "failed": 0,
+      "status_breakdown": {
+        "generated": 10,
+        "needs_review": 2,
+        "failed": 0
+      },
+      "videos_rendered_and_verified": 12,
+      "vision_claims_stripped_items": 0,
+      "audit_warnings_items": 0,
+      "missing_facts_flagged_items": 12,
+      "latency_s": {
+        "vision_p50": 6.603,
+        "vision_p95": 6.925,
+        "copy_p50": 9.439,
+        "copy_p95": 9.676,
+        "render_p50": 0.726,
+        "render_p95": 0.781
+      },
+      "workflow_check": {
+        "reviewed_approved": 12,
+        "scheduled": 6,
+        "due_reminders_first_scan": 6,
+        "due_reminders_second_scan": 0,
+        "dashboard": {
+          "total_briefs": 12,
+          "status_counts": {
+            "published_logged": 4,
+            "scheduled": 2,
+            "approved": 6
+          },
+          "metrics_totals": {
+            "published": 4,
+            "impressions": 23500,
+            "views": 6830,
+            "interactions": 1026,
+            "dm_inquiries": 55,
+            "avg_engagement_rate": 0.1502,
+            "avg_dm_rate": 0.0081
+          },
+          "by_category": {
+            "对戒": {
+              "count": 1,
+              "views": 1850,
+              "interactions": 264,
+              "dm_inquiries": 15,
+              "engagement_rate": 0.1427,
+              "dm_rate": 0.0081
+            },
+            "珍珠项链": {
+              "count": 1,
+              "views": 1520,
+              "interactions": 223,
+              "dm_inquiries": 11,
+              "engagement_rate": 0.1467,
+              "dm_rate": 0.0072
+            },
+            "彩色宝石戒指": {
+              "count": 1,
+              "views": 2340,
+              "interactions": 401,
+              "dm_inquiries": 22,
+              "engagement_rate": 0.1714,
+              "dm_rate": 0.0094
+            },
+            "手镯": {
+              "count": 1,
+              "views": 1120,
+              "interactions": 138,
+              "dm_inquiries": 7,
+              "engagement_rate": 0.1232,
+              "dm_rate": 0.0063
+            }
+          }
+        }
+      }
+    },
+    "items": [
+      {
+        "brief_id": "cf-001",
+        "sku_id": "JWL-RING-001",
+        "product_name": "星芒铂金简约对戒",
+        "category": "对戒",
+        "case_type": "standard",
+        "image_url": "media/images/jwl-ring-001.png",
+        "video_url": "media/videos/cf-001.mp4",
+        "confirmed_facts": {
+          "material": "PT950 铂金",
+          "weight_or_size": "男戒约 4.2g / 女戒约 2.8g，支持 8-22 号刻字定制",
+          "price_range": "对戒合计官方价 7800 元",
+          "craft_and_cert": "内弧舒适抛光工艺，附国家珠宝玉石检验检测中心（NGTC）证书",
+          "target_scene": "订婚、领证、日常叠戴",
+          "compliance_note": "定制周期 7 个工作日，不承诺现货当天取货"
+        },
+        "status": "generated",
+        "visible_features": {
+          "dominant_colors": [
+            "银白色金属色调"
+          ],
+          "silhouette_and_shape": [
+            "两个圆环状戒指",
+            "左侧戒指表面有微小的星芒状装饰点缀",
+            "右侧戒指为光滑的圆形轮廓"
+          ],
+          "surface_finish": [
+            "整体光泽平滑，具有温润的光感"
+          ],
+          "visual_style_tags": [
+            "极简",
+            "简约"
+          ],
+          "composition_notes": "两个戒指并置于浅色背景的平面上"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "星芒铂金对戒｜简约设计藏星芒",
+          "铂金对戒｜日常叠戴不挑人",
+          "星芒点缀的简约铂金对戒"
+        ],
+        "xhs_body": "✨星芒点缀的铂金对戒，简约线条勾勒出温柔的日常感。左侧微小星芒装饰在光滑圆环上若隐若现，右侧纯圆轮廓带来稳重的平衡感，整体温润光泽适合手部轻触。\n\n✅已确认：PT950铂金材质，男戒4.2g/女戒2.8g，附NGTC证书，支持8-22号刻字定制。\n\n订婚、领证或日常叠戴都适合，轻盈不压手。定制周期7天，现货可选，但需提前确认刻字。✨\n\n私信我聊聊你的尺码和喜好，一起定制专属星芒小确幸吧～",
+        "xhs_tags": [
+          "铂金对戒",
+          "简约戒指",
+          "星芒设计",
+          "NGTC证书",
+          "订婚礼物",
+          "定制戒指"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "星芒点缀",
+            "subtitle": "简约铂金对戒",
+            "voiceover": "星芒在铂金环上轻轻闪烁"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "温润光感",
+            "subtitle": "左侧微星芒，右侧光滑圆环",
+            "voiceover": "温润光泽，轻触即现细腻质感"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "已确认参数",
+            "subtitle": "PT950铂金 | NGTC证书",
+            "voiceover": "PT950铂金材质，附NGTC证书，支持刻字定制"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "日常叠戴",
+            "subtitle": "订婚/领证/日常都适合",
+            "voiceover": "轻盈不压手，订婚领证日常叠戴都合适"
+          }
+        ],
+        "missing_facts_notes": [
+          "未提供定制周期具体天数，文案未作相关承诺"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 295390
+        },
+        "vision_s": 8.247,
+        "copy_s": 9.543,
+        "render_s": 0.724
+      },
+      {
+        "brief_id": "cf-002",
+        "sku_id": "JWL-NECK-002",
+        "product_name": "温润白珠锁骨链",
+        "category": "珍珠项链",
+        "case_type": "standard",
+        "image_url": "media/images/jwl-neck-002.png",
+        "video_url": "media/videos/cf-002.mp4",
+        "confirmed_facts": {
+          "material": "近圆淡水养殖珍珠（7-7.5mm）配 18K 黄金延长扣",
+          "weight_or_size": "链长 40cm + 5cm 调节链",
+          "price_range": "官方价 2680 元",
+          "craft_and_cert": "手工逐颗丝线打结防散落，提供品牌材质质保卡",
+          "target_scene": "母亲节/生日送妈妈、日常通勤搭配衬衫",
+          "compliance_note": "珍珠存在天然微瑕与生长纹，文案需如实说明不夸大无瑕"
+        },
+        "status": "generated",
+        "visible_features": {
+          "dominant_colors": [
+            "乳白色",
+            "银白色金属色调"
+          ],
+          "silhouette_and_shape": [
+            "U形弧线排列的珠串设计",
+            "多个圆形珠子连接成链状"
+          ],
+          "surface_finish": [
+            "珠子表面呈现温润光泽感",
+            "金属连接处可见低调的光泽"
+          ],
+          "visual_style_tags": [
+            "极简",
+            "通勤"
+          ],
+          "composition_notes": "产品呈水平弧线状悬挂于画面中央，背景简洁。"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "通勤必备｜温润白珠锁骨链轻盈不压肩",
+          "锁骨链新选择｜淡水珍珠U形弧线设计",
+          "妈妈的温柔｜温润白珠链日常通勤好搭"
+        ],
+        "xhs_body": "✨锁骨链的温柔触感，让通勤时刻多一份轻盈。温润白珠串成U形弧线，自然垂坠在锁骨处，搭配18K黄金延长扣，既轻盈又稳固。\n\n✅ 已确认：淡水珍珠（7-7.5mm）+ 18K黄金延长扣，链长40cm可调节，官方价2680元。手工逐颗丝线打结防散落，附品牌材质质保卡。\n\n日常通勤搭配浅色衬衫，或是母亲节送妈妈的贴心选择。珍珠虽有天然微瑕，但温润光泽感让每颗珠子都更显自然。✨\n\n私信我「锁骨链」，获取最新上架信息，一起为妈妈选对礼物吧～",
+        "xhs_tags": [
+          "通勤穿搭",
+          "淡水珍珠",
+          "温润锁骨链",
+          "母亲节礼物",
+          "轻奢珠宝"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "通勤温柔",
+            "subtitle": "锁骨链的轻盈感",
+            "voiceover": "通勤时刻，锁骨链的温柔触感让每一步都轻盈"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "温润白珠",
+            "subtitle": "U形弧线自然垂坠",
+            "voiceover": "温润白珠串成U形弧线，自然垂坠在锁骨处"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "已确认参数",
+            "subtitle": "淡水珍珠+18K黄金",
+            "voiceover": "淡水珍珠（7-7.5mm）配18K黄金延长扣，链长40cm可调节"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "妈妈的礼物",
+            "subtitle": "通勤/母亲节都适合",
+            "voiceover": "日常通勤搭配衬衫，母亲节送妈妈的贴心选择"
+          }
+        ],
+        "missing_facts_notes": [
+          "未提供证书编号，文案未作相关承诺"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 273850
+        },
+        "vision_s": 6.619,
+        "copy_s": 9.676,
+        "render_s": 0.688
+      },
+      {
+        "brief_id": "cf-003",
+        "sku_id": "JWL-RING-003",
+        "product_name": "复古宫廷红宝石戒指",
+        "category": "彩色宝石戒指",
+        "case_type": "standard",
+        "image_url": "media/images/jwl-ring-003.png",
+        "video_url": "media/videos/cf-003.mp4",
+        "confirmed_facts": {
+          "material": "18K 黄金镶嵌天然红宝石（主石约 0.65ct）配小钻围镶",
+          "weight_or_size": "总重约 3.1g，戒面宽 8.5mm",
+          "price_range": "官方价 13800 元",
+          "craft_and_cert": "手工滚珠边工艺，附 Guild 彩宝检测证书",
+          "target_scene": "周年纪念日、复古晚宴、求婚仪式",
+          "compliance_note": "彩宝颜色受光线影响，实拍以自然光为准"
+        },
+        "status": "generated",
+        "visible_features": {
+          "dominant_colors": [
+            "暖金色调",
+            "深红色宝石状"
+          ],
+          "silhouette_and_shape": [
+            "圆形戒托",
+            "中央为椭圆形主石",
+            "周围环绕多个小圆点装饰物"
+          ],
+          "surface_finish": [
+            "金属部分呈现温润光泽",
+            "宝石表面有明显的光泽感"
+          ],
+          "visual_style_tags": [
+            "复古",
+            "宫廷风格"
+          ],
+          "composition_notes": "戒指主体居中，背景为深灰色调。"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "复古宫廷风，红宝石戒指点亮你的仪式感",
+          "暖金戒托+深红宝石，复古宫廷的温柔告白",
+          "周年纪念日必戴！这枚红宝石戒指太有feel了"
+        ],
+        "xhs_body": "✨ 暖金色调的戒托与深红宝石碰撞出复古宫廷的温柔感，椭圆形主石被小圆点装饰环绕，整体线条流畅又不失精致。\n\n✅ 已确认：18K黄金镶嵌天然红宝石（主石约0.65ct），总重3.1g，戒面宽8.5mm，附Guild彩宝检测证书。手工滚珠边工艺让细节更显高级。\n\n适合周年纪念、复古晚宴或求婚仪式，日常佩戴也能展现独特品味。✨\n\n（小提示：彩宝颜色受光线影响，实拍以自然光为准）\n\n👉 想了解最新上架信息？私信我，帮你查最新价格和款式！",
+        "xhs_tags": [
+          "复古宫廷戒指",
+          "红宝石戒指",
+          "周年纪念礼物",
+          "手工珠宝",
+          "彩宝检测证书"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "复古宫廷风",
+            "subtitle": "暖金戒托+深红宝石",
+            "voiceover": "暖金色调的戒托与深红宝石，碰撞出复古宫廷的温柔感。"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "细节特写",
+            "subtitle": "椭圆主石+小圆点装饰",
+            "voiceover": "椭圆形主石被小圆点环绕，手工滚珠边工艺更显精致。"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "已确认参数",
+            "subtitle": "18K黄金 | 0.65ct红宝石",
+            "voiceover": "18K黄金镶嵌天然红宝石（0.65ct），总重3.1g，附Guild彩宝检测证书。"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "仪式感场景",
+            "subtitle": "周年纪念/求婚/晚宴",
+            "voiceover": "适合周年纪念、复古晚宴或求婚仪式，日常佩戴也超有feel。"
+          }
+        ],
+        "missing_facts_notes": [
+          "未提供具体证书编号，文案未作相关承诺"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 325490
+        },
+        "vision_s": 6.637,
+        "copy_s": 9.888,
+        "render_s": 0.745
+      },
+      {
+        "brief_id": "cf-004",
+        "sku_id": "JWL-BANG-004",
+        "product_name": "流光素圈黄金手镯",
+        "category": "手镯",
+        "case_type": "standard",
+        "image_url": "media/images/jwl-bang-004.png",
+        "video_url": "media/videos/cf-004.mp4",
+        "confirmed_facts": {
+          "material": "足金 999（古法哑光工艺）",
+          "weight_or_size": "约 18.5g，圈口 54-60mm 可选",
+          "price_range": "按当日金价加每克 68 元工费计价（约 12600-13200 元区间）",
+          "craft_and_cert": "古法磨砂手工打磨，附足金质检标签",
+          "target_scene": "本命年礼赠、通勤单戴或叠戴腕表",
+          "compliance_note": "金价随大盘波动，不得承诺投资保值或升值"
+        },
+        "status": "generated",
+        "visible_features": {
+          "dominant_colors": [
+            "暖金色调"
+          ],
+          "silhouette_and_shape": [
+            "圆形环状",
+            "均匀的圆周轮廓"
+          ],
+          "surface_finish": [
+            "镜面反光感",
+            "表面平滑"
+          ],
+          "visual_style_tags": [
+            "极简",
+            "复古"
+          ],
+          "composition_notes": "画面中央，物体呈水平放置的环状结构。"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "流光素圈手镯｜古法足金的温柔日常",
+          "暖金圆环轻绕腕间，复古又高级",
+          "足金手镯选它｜通勤叠戴不挑人"
+        ],
+        "xhs_body": "✨流光素圈黄金手镯，用古法哑光工艺打造的暖金色圆环，表面平滑镜面反光，环状结构均匀圆周轮廓，复古极简风拿捏得刚刚好。\n\n✅已确认：足金999材质，约18.5g，圈口54-60mm可选；按当日金价加每克68元工费计价（约12600-13200元）；附足金质检标签，古法磨砂手工打磨。\n\n本命年送礼、通勤单戴或叠戴腕表都超适配，日常佩戴不挑场合，温柔又高级。\n\n👉 金价随市场波动，具体价格可私信咨询最新上架信息。",
+        "xhs_tags": [
+          "足金手镯",
+          "古法工艺",
+          "复古手镯",
+          "通勤穿搭",
+          "本命年礼物",
+          "手镯推荐"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "暖金流光",
+            "subtitle": "古法足金的温柔日常",
+            "voiceover": "手腕轻绕，暖金流光在指尖流转"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "镜面圆环",
+            "subtitle": "表面平滑，均匀圆周轮廓",
+            "voiceover": "古法哑光工艺，镜面反光感，复古极简风"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "足金999",
+            "subtitle": "约18.5g，圈口54-60mm可选",
+            "voiceover": "足金999材质，古法磨砂手工打磨，附足金质检标签"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "通勤叠戴",
+            "subtitle": "本命年礼赠、通勤单戴都超适配",
+            "voiceover": "本命年送礼、通勤单戴或叠戴腕表，温柔高级不挑场合"
+          }
+        ],
+        "missing_facts_notes": [
+          "未提供价格具体数值，文案未作相关承诺"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 339916
+        },
+        "vision_s": 6.138,
+        "copy_s": 9.419,
+        "render_s": 0.721
+      },
+      {
+        "brief_id": "cf-005",
+        "sku_id": "JWL-EAR-005",
+        "product_name": "几何银灰通勤耳环",
+        "category": "耳环",
+        "case_type": "standard",
+        "image_url": "media/images/jwl-ear-005.png",
+        "video_url": "media/videos/cf-005.mp4",
+        "confirmed_facts": {
+          "material": "S925 银镀白金防氧化层",
+          "weight_or_size": "单只约 1.6g，长度 22mm，轻盈不坠耳",
+          "price_range": "官方价 520 元",
+          "craft_and_cert": "拉丝哑面结合镜面切角，附 S925 印记",
+          "target_scene": "职场通勤、西装与极简针织搭配",
+          "compliance_note": "银饰避免接触香水与温泉"
+        },
+        "status": "generated",
+        "visible_features": {
+          "dominant_colors": [
+            "银白色",
+            "浅灰色"
+          ],
+          "silhouette_and_shape": [
+            "垂坠式耳环",
+            "顶部为圆形小饰物",
+            "主体部分呈菱形轮廓",
+            "菱形中央镶嵌有小型星芒状装饰"
+          ],
+          "surface_finish": [
+            "金属部分呈现温润光泽",
+            "整体设计简洁，无明显高反光区域"
+          ],
+          "visual_style_tags": [
+            "极简",
+            "通勤"
+          ],
+          "composition_notes": "左右对称的成对耳环展示，背景为纯色平坦底座。"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "通勤必备！几何银灰耳环轻盈不坠耳",
+          "职场穿搭新选择，几何银灰通勤耳环",
+          "极简风通勤耳环，银灰几何设计显气质"
+        ],
+        "xhs_body": "✨几何银灰通勤耳环，职场穿搭的轻盈点睛！\n\n垂坠式设计搭配菱形轮廓，顶部圆形小饰物与星芒状装饰相得益彰，温润光泽不刺眼，通勤时也能轻松驾驭。单只1.6g轻盈不坠耳，22mm长度适配西装与极简针织，职场女性的日常小确幸。\n\n✅已确认：S925银镀白金防氧化层，官方价520元，附S925印记\n\n通勤场景下，它既不抢眼又不失格调，搭配西装或针织衫都超有质感。小细节处见真章，日常通勤也能穿出高级感～\n\n👉 想了解最新上架信息？私信我，帮你查最新价格和款式！",
+        "xhs_tags": [
+          "通勤穿搭",
+          "职场配饰",
+          "几何耳环",
+          "银饰",
+          "极简风",
+          "轻奢通勤",
+          "日常穿搭"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "通勤点睛",
+            "subtitle": "几何银灰耳环，轻盈不坠耳",
+            "voiceover": "职场通勤，需要一点轻盈的点睛"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "温润光泽",
+            "subtitle": "垂坠式设计，菱形轮廓细节",
+            "voiceover": "垂坠式设计，菱形轮廓，顶部圆形小饰物与星芒装饰相得益彰"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "已确认参数",
+            "subtitle": "S925银镀白金，官方价520元",
+            "voiceover": "S925银镀白金防氧化层，官方价520元，附S925印记"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "通勤场景",
+            "subtitle": "西装+极简针织，轻奢通勤日常",
+            "voiceover": "通勤场景下，它既不抢眼又不失格调，搭配西装或针织衫超有质感"
+          }
+        ],
+        "missing_facts_notes": [
+          "未提供价格/克重/证书，文案未作相关承诺"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 301646
+        },
+        "vision_s": 6.925,
+        "copy_s": 9.459,
+        "render_s": 0.682
+      },
+      {
+        "brief_id": "cf-006",
+        "sku_id": "JWL-BROO-006",
+        "product_name": "翠韵蛋面胸针吊坠两用款",
+        "category": "胸针",
+        "case_type": "standard",
+        "image_url": "media/images/jwl-broo-006.png",
+        "video_url": "media/videos/cf-006.mp4",
+        "confirmed_facts": {
+          "material": "18K 金镶嵌天然翡翠 A 货蛋面",
+          "weight_or_size": "胸针尺寸 32mm × 18mm，隐藏式扣头可穿链作吊坠",
+          "price_range": "官方价 4980 元",
+          "craft_and_cert": "双用隐形扣设计，附 NGTC 翡翠 A 货鉴定证书",
+          "target_scene": "婚礼嘉宾礼服、新中式外套、节日礼赠长辈",
+          "compliance_note": "仅说明天然翡翠 A 货，不使用帝王绿等未认证等级描述"
+        },
+        "status": "generated",
+        "visible_features": {
+          "dominant_colors": [
+            "深绿色",
+            "暖金色调"
+          ],
+          "silhouette_and_shape": [
+            "中心为椭圆形主石区域",
+            "周围环绕着多个呈弧形或圆环状的金属装饰物，整体造型类似花朵或蛋面结构"
+          ],
+          "surface_finish": [
+            "深绿色部分呈现温润光泽感",
+            "暖金色调的金属部分具有一定的立体感和光泽度"
+          ],
+          "visual_style_tags": [
+            "古典",
+            "精致"
+          ],
+          "composition_notes": "整体构图呈中心对称，结构层次分明。"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "深绿蛋面胸针｜新中式礼服的点睛之笔",
+          "32mm椭圆蛋面｜天然翡翠A货胸针吊坠两用",
+          "温润翠色点缀礼服｜18K金镶嵌A货翡翠"
+        ],
+        "xhs_body": "✨ 深绿蛋面胸针吊坠两用款，中心椭圆形天然翡翠A货温润如玉，暖金色18K金边框环绕，层次感十足的花朵造型让礼服瞬间提升质感。\n\n✅ 已确认：胸针尺寸32mm×18mm，附NGTC翡翠A货鉴定证书，官方价4980元（双用隐形扣设计，可作吊坠）。\n\n适合婚礼嘉宾、新中式外套搭配，或是节日赠长辈的贴心礼物。日常佩戴既显精致又不张扬，小众设计却有高级感。\n\n私信我获取最新上架信息，一起把温润翠色带进生活吧～",
+        "xhs_tags": [
+          "翡翠胸针",
+          "新中式穿搭",
+          "天然翡翠A货",
+          "18K金镶嵌",
+          "婚礼礼物",
+          "节日礼赠"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "温润翠色",
+            "subtitle": "新中式礼服点睛之笔",
+            "voiceover": "深绿蛋面，温润如玉的天然翡翠A货"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "18K金边框",
+            "subtitle": "暖金色调立体光泽",
+            "voiceover": "18K金镶嵌，弧形金属装饰环绕"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "双用设计",
+            "subtitle": "胸针吊坠两用，附NGTC证书",
+            "voiceover": "32mm×18mm，官方价4980元，A货翡翠鉴定证书"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "礼赠时刻",
+            "subtitle": "婚礼/节日/新中式外套",
+            "voiceover": "适合婚礼嘉宾、节日礼赠长辈，日常佩戴显精致不张扬"
+          }
+        ],
+        "missing_facts_notes": [
+          "未提供克重，文案未作相关承诺"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 296779
+        },
+        "vision_s": 6.561,
+        "copy_s": 9.669,
+        "render_s": 0.781
+      },
+      {
+        "brief_id": "cf-007",
+        "sku_id": "JWL-PEND-007",
+        "product_name": "蓝夜星月吊坠项链",
+        "category": "吊坠",
+        "case_type": "standard",
+        "image_url": "media/images/jwl-pend-007.png",
+        "video_url": "media/videos/cf-007.mp4",
+        "confirmed_facts": {
+          "material": "18K 玫瑰金配蓝宝石点缀（约 0.12ct）",
+          "weight_or_size": "吊坠宽 11mm，链长 42cm",
+          "price_range": "官方价 1780 元",
+          "craft_and_cert": "微镶星芒刻面，附品牌礼盒与质检单",
+          "target_scene": "毕业礼物、生日礼、约会叠戴",
+          "compliance_note": "细链日常佩戴避免大力拉扯"
+        },
+        "status": "generated",
+        "visible_features": {
+          "dominant_colors": [
+            "深蓝色",
+            "暖金色调",
+            "亮蓝色"
+          ],
+          "silhouette_and_shape": [
+            "月牙形吊坠",
+            "五角星造型的中心装饰物",
+            "细长的金属链条连接件"
+          ],
+          "surface_finish": [
+            "部分区域呈现哑光质感",
+            "金属表面有温润的光泽"
+          ],
+          "visual_style_tags": [
+            "神秘",
+            "简约",
+            "夜空主题"
+          ],
+          "composition_notes": "吊坠悬挂于细链上，整体构图居中偏下。"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "夜空蓝月牙吊坠，毕业礼物选它！",
+          "18K玫瑰金蓝宝石，简约又高级",
+          "蓝夜星月吊坠，约会叠戴新选择"
+        ],
+        "xhs_body": "✨夜空蓝调的月牙吊坠，搭配暖金色星芒点缀，简约线条勾勒出神秘夜空感。细链轻盈垂坠，哑光与温润光泽交织，日常佩戴不抢镜却有高级质感。\n\n✅已确认：18K玫瑰金基底，蓝宝石约0.12ct，吊坠宽11mm，链长42cm。微镶星芒刻面工艺，附品牌礼盒与质检单。\n\n毕业季、生日或约会时，叠戴在简约款上，既显气质又不夸张。细链需避免大力拉扯哦～\n\n私信我‘蓝夜’，获取最新上架价格和定制选项，让夜空的浪漫更贴近你！",
+        "xhs_tags": [
+          "毕业礼物",
+          "生日礼物",
+          "约会穿搭",
+          "蓝宝石项链",
+          "18k玫瑰金",
+          "简约吊坠",
+          "夜空主题"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "夜空蓝月",
+            "subtitle": "月牙吊坠，神秘又温柔",
+            "voiceover": "细链轻垂，夜空的蓝调在指尖流转"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "星芒细节",
+            "subtitle": "微镶星芒刻面，温润光泽",
+            "voiceover": "哑光与光泽交织，每一道细纹都藏着故事"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "已确认参数",
+            "subtitle": "18K玫瑰金+0.12ct蓝宝石",
+            "voiceover": "吊坠宽11mm，链长42cm，附质检单与礼盒"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "夜空约会",
+            "subtitle": "叠戴显气质，毕业季必选",
+            "voiceover": "细链日常佩戴，避免大力拉扯，让浪漫自然流淌"
+          }
+        ],
+        "missing_facts_notes": [
+          "未提供价格更新信息，文案未作相关承诺"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 286122
+        },
+        "vision_s": 6.804,
+        "copy_s": 9.469,
+        "render_s": 0.728
+      },
+      {
+        "brief_id": "cf-008",
+        "sku_id": "JWL-CUFF-008",
+        "product_name": "黑曜方棱男士袖扣",
+        "category": "袖扣",
+        "case_type": "standard",
+        "image_url": "media/images/jwl-cuff-008.png",
+        "video_url": "media/videos/cf-008.mp4",
+        "confirmed_facts": {
+          "material": "精钢镀铑镶嵌黑玛瑙薄片",
+          "weight_or_size": "单枚 15mm × 15mm，T 字活动扣",
+          "price_range": "官方价 890 元",
+          "craft_and_cert": "镜面抛光边框，配黑色绒面礼盒",
+          "target_scene": "商务正装、婚礼新郎配饰、送职场男士",
+          "compliance_note": "明确标注黑玛瑙材质，不混称黑钻"
+        },
+        "status": "generated",
+        "visible_features": {
+          "dominant_colors": [
+            "银白色金属色调",
+            "深灰色背景"
+          ],
+          "silhouette_and_shape": [
+            "方形轮廓的两个独立饰品",
+            "饰品内部可见一个星形或十字形的装饰元素"
+          ],
+          "surface_finish": [
+            "金属部分呈现哑光质感",
+            "整体视觉效果平整，无明显高反光区域"
+          ],
+          "visual_style_tags": [
+            "极简",
+            "几何"
+          ],
+          "composition_notes": "两个尺寸和造型一致的方形饰品并列展示在深灰色背景上。"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "简约几何风，黑曜方棱袖扣点亮商务穿搭",
+          "黑曜石方棱袖扣，男士正装的低调奢华",
+          "几何线条勾勒，黑玛瑙袖扣让商务更精致"
+        ],
+        "xhs_body": "✨ 两个独立的方形黑曜石袖扣并列，哑光金属边框与深灰背景碰撞出极简高级感。单枚15mm×15mm的T字活动扣设计，既保证了商务场合的稳重，又不失细节的精致感。\n\n✅ 已确认：精钢镀铑镶嵌黑玛瑙薄片，镜面抛光边框，配黑色绒面礼盒。官方价890元，适合商务正装、婚礼新郎或送职场男士。\n\n职场中需要一点小仪式感？这款袖扣能为你的正装增添一份低调的精致。私信我获取最新上架信息，让商务穿搭更有质感～",
+        "xhs_tags": [
+          "商务袖扣",
+          "黑玛瑙袖扣",
+          "男士正装",
+          "极简风",
+          "袖扣搭配",
+          "职场穿搭",
+          "袖扣礼物"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "商务新细节",
+            "subtitle": "黑曜石方棱袖扣",
+            "voiceover": "商务场合的细节，从袖扣开始"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "哑光金属边框",
+            "subtitle": "深灰背景+几何线条",
+            "voiceover": "哑光质感与深灰背景，打造极简高级感"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "已确认材质",
+            "subtitle": "精钢镀铑+黑玛瑙薄片",
+            "voiceover": "精钢镀铑镶嵌黑玛瑙薄片，镜面抛光边框，官方价890元"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "职场小仪式",
+            "subtitle": "商务正装/婚礼新郎/送礼",
+            "voiceover": "商务正装、婚礼新郎或送职场男士，让细节更有温度"
+          }
+        ],
+        "missing_facts_notes": [
+          "未提供克重，文案未作相关承诺",
+          "未提供检测证书信息，文案未作证书背书。"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 238719
+        },
+        "vision_s": 6.344,
+        "copy_s": 8.564,
+        "render_s": 0.7
+      },
+      {
+        "brief_id": "cf-009",
+        "sku_id": "JWL-CLIP-009",
+        "product_name": "云朵珍珠无耳洞耳夹",
+        "category": "耳夹",
+        "case_type": "missing_facts",
+        "image_url": "media/images/jwl-clip-009.png",
+        "video_url": "media/videos/cf-009.mp4",
+        "confirmed_facts": {
+          "material": "玫瑰金色金属托配珍珠造型（具体金含量待质检确认）",
+          "weight_or_size": "",
+          "price_range": "",
+          "craft_and_cert": "硅胶软垫蚊香盘耳夹结构，无耳洞可佩戴",
+          "target_scene": "无耳洞日常通勤与约会",
+          "compliance_note": "新品打样阶段，尚未定价且无证书，禁止编造价格和材质纯度"
+        },
+        "status": "needs_review",
+        "visible_features": {
+          "dominant_colors": [
+            "暖米色调",
+            "浅肉粉色调"
+          ],
+          "silhouette_and_shape": [
+            "由多个圆形元素组合而成",
+            "整体造型呈垂坠感，带有弧度线条连接各个圆点"
+          ],
+          "surface_finish": [
+            "表面光泽平滑，呈现温润的哑光质感"
+          ],
+          "visual_style_tags": [
+            "极简",
+            "温柔",
+            "日常佩戴风格"
+          ],
+          "composition_notes": "左右对称排列，两个耳夹并列展示在画面中央偏下位置。"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "云朵珍珠耳夹｜无耳洞也能美到发光✨",
+          "温柔垂坠感｜无耳洞通勤约会新选择",
+          "软垫耳夹｜珍珠云朵造型，日常佩戴不伤耳"
+        ],
+        "xhs_body": "✨云朵珍珠耳夹，用温柔线条勾勒出自然垂坠感。暖米与浅肉粉的渐变色调，让耳饰在通勤与约会中都显得轻盈又高级。\n\n✅已确认：玫瑰金金属托+珍珠造型，硅胶软垫设计（无耳洞可直接佩戴），专为无耳洞人群打造。当前为新品打样阶段，价格与证书待最终确认，欢迎私信获取最新上架信息。\n\n日常通勤时轻盈贴合耳垂，约会时垂坠感自然点缀，温柔又不张扬的细节，让每个瞬间都舒适有型。",
+        "xhs_tags": [
+          "无耳洞耳饰",
+          "云朵珍珠",
+          "温柔通勤",
+          "软垫耳夹",
+          "日常穿搭",
+          "轻奢耳饰"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "温柔垂坠",
+            "subtitle": "无耳洞也能美到发光",
+            "voiceover": "暖米与浅肉粉渐变，云朵珍珠垂坠感"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "温润光泽",
+            "subtitle": "表面哑光质感，轻盈不粘腻",
+            "voiceover": "哑光温润，通勤约会都舒适"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "无耳洞设计",
+            "subtitle": "硅胶软垫，直接佩戴不伤耳",
+            "voiceover": "软垫设计，无耳洞也能轻松佩戴"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "日常通勤",
+            "subtitle": "温柔垂坠，约会都舒适有型",
+            "voiceover": "通勤约会，温柔又不张扬"
+          }
+        ],
+        "missing_facts_notes": [
+          "未提供重量/价格，文案未作相关承诺",
+          "未提供克重与尺寸参数，文案已规避具体数值声明。",
+          "未提供检测证书信息，文案未作证书背书。",
+          "材质含金量待质检确认，发布前须核对最终质检报告。"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 277305
+        },
+        "vision_s": 6.586,
+        "copy_s": 8.286,
+        "render_s": 0.739
+      },
+      {
+        "brief_id": "cf-010",
+        "sku_id": "JWL-BRAC-010",
+        "product_name": "玫瑰金细链手链（样版）",
+        "category": "手链",
+        "case_type": "missing_facts",
+        "image_url": "media/images/jwl-brac-010.png",
+        "video_url": "media/videos/cf-010.mp4",
+        "confirmed_facts": {
+          "material": "18K 玫瑰金（具体克重待大货称重）",
+          "weight_or_size": "",
+          "price_range": "预计 1500 元左右（最终售价待确认）",
+          "craft_and_cert": "",
+          "target_scene": "交往周年礼物、极简叠戴",
+          "compliance_note": "克重和证书暂缺，文案需标明以最终上架参数为准"
+        },
+        "status": "needs_review",
+        "visible_features": {
+          "dominant_colors": [
+            "暖金色调",
+            "浅米色/裸色宝石状"
+          ],
+          "silhouette_and_shape": [
+            "圆形手链造型",
+            "由多个小圆点状元素串联而成",
+            "中央偏上位置有一个略大的单颗圆点状装饰物"
+          ],
+          "surface_finish": [
+            "整体光泽柔和，带有温润的光感"
+          ],
+          "visual_style_tags": [
+            "极简",
+            "优雅",
+            "通勤"
+          ],
+          "composition_notes": "手链呈水平放置于画面中央偏下位置，背景简洁。"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "玫瑰金细链手链｜通勤优雅的温柔小确幸",
+          "日常叠戴不挑人｜玫瑰金细链手链",
+          "通勤约会都适合｜这串玫瑰金细链太治愈了"
+        ],
+        "xhs_body": "✨手链水平轻放画面中央，暖金色调与浅米色宝石状元素交织，温润光感自然流淌。\n\n✅已确认：18K玫瑰金材质（克重待大货称重），预计1500元价位（最终价格以实物为准）。\n\n适合日常通勤、约会叠戴，极简设计不挑穿搭风格，轻松驾驭职场与休闲场景。\n\n✨私信「玫瑰金细链」获取最新上架参数，让温柔陪伴更精准～",
+        "xhs_tags": [
+          "玫瑰金手链",
+          "通勤穿搭",
+          "极简首饰",
+          "手链叠戴",
+          "日常礼物"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "通勤温柔",
+            "subtitle": "手链轻放画面中央",
+            "voiceover": "晨光中，一串玫瑰金细链静静等待你的故事"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "温润光感",
+            "subtitle": "暖金色调与浅米色宝石",
+            "voiceover": "温润的光感，让每一刻都柔软可触"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "18K玫瑰金",
+            "subtitle": "克重待称重，价格待确认",
+            "voiceover": "18K玫瑰金材质，通勤约会都适合"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "叠戴小确幸",
+            "subtitle": "私信获取最新参数",
+            "voiceover": "私信「玫瑰金细链」，让温柔陪伴更精准"
+          }
+        ],
+        "missing_facts_notes": [
+          "克重未提供，文案未作相关承诺",
+          "证书未提供，文案未作相关承诺"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 301348
+        },
+        "vision_s": 6.444,
+        "copy_s": 8.851,
+        "render_s": 0.78
+      },
+      {
+        "brief_id": "cf-011",
+        "sku_id": "JWL-RING-011",
+        "product_name": "璀璨六爪培育钻戒",
+        "category": "钻戒",
+        "case_type": "compliance_risk",
+        "image_url": "media/images/jwl-ring-011.png",
+        "video_url": "media/videos/cf-011.mp4",
+        "confirmed_facts": {
+          "material": "18K 白金镶嵌 1.0ct 实验室培育钻石（D色 VVS2）",
+          "weight_or_size": "戒臂宽 2.0mm，总重约 2.7g",
+          "price_range": "官方价 6999 元",
+          "craft_and_cert": "附 IGI 培育钻石鉴定证书",
+          "target_scene": "高性价比求婚、纪念日礼物",
+          "compliance_note": "运营原稿备注包含风险词：请勿使用全网最低、绝对保值、天然顶级无瑕等违规宣传，必须明确写培育钻石"
+        },
+        "status": "generated",
+        "visible_features": {
+          "dominant_colors": [
+            "银白色金属色",
+            "透明宝石状"
+          ],
+          "silhouette_and_shape": [
+            "圆形戒托",
+            "顶部呈菱形切割的宝石造型",
+            "爪镶设计，由四片或更多金属结构支撑主石"
+          ],
+          "surface_finish": [
+            "金属部分呈现镜面反光感",
+            "整体光泽均匀，具有珠宝的晶莹质感"
+          ],
+          "visual_style_tags": [
+            "经典",
+            "简约",
+            "正式"
+          ],
+          "composition_notes": "戒托居于画面中央偏下位置，背景为纯色深灰色。"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "✨6爪培育钻戒｜简约高级感，求婚首选",
+          "💍1.0ct培育钻戒｜白金戒托显高级",
+          "✨圆形六爪戒｜D色VVS2培育钻，高性价比之选"
+        ],
+        "xhs_body": "✨戒托居中偏下，银白金属与透亮钻石的碰撞感十足。镜面反光下，菱形切割的钻石在深灰背景中若隐若现，简约设计却自带高级质感。\n\n✅已确认：18K白金戒托，1.0ct实验室培育钻石（D色VVS2），附IGI证书，总重2.7g，官方价6999元。戒臂宽2.0mm，适合日常佩戴。\n\n适合高性价比求婚、纪念日等仪式感场景，日常通勤也能轻松驾驭。✨\n\n私信我获取最新上架信息，定制专属仪式感吧～",
+        "xhs_tags": [
+          "培育钻石",
+          "六爪戒",
+          "白金戒托",
+          "高性价比求婚",
+          "IGI证书",
+          "简约钻戒"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "✨简约六爪",
+            "subtitle": "实验室培育钻石，高性价比之选",
+            "voiceover": "镜面反光的白金戒托，简约设计却充满仪式感。"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "💎D色VVS2",
+            "subtitle": "1.0ct实验室培育钻石",
+            "voiceover": "菱形切割的钻石在深灰背景中若隐若现，镜面光泽均匀。"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "✅已确认参数",
+            "subtitle": "18K白金戒托 | 2.7g | IGI证书",
+            "voiceover": "1.0ct实验室培育钻石（D色VVS2），附IGI证书，总重2.7g。"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "💍仪式感场景",
+            "subtitle": "高性价比求婚/纪念日礼物",
+            "voiceover": "日常通勤也能轻松驾驭，高性价比求婚、纪念日首选。"
+          }
+        ],
+        "missing_facts_notes": [
+          "未提供证书编号，文案未作相关承诺"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 297431
+        },
+        "vision_s": 6.784,
+        "copy_s": 9.323,
+        "render_s": 0.717
+      },
+      {
+        "brief_id": "cf-012",
+        "sku_id": "JWL-NECK-012",
+        "product_name": "红玛瑙平安扣手绳项链",
+        "category": "节日珠宝",
+        "case_type": "compliance_risk",
+        "image_url": "media/images/jwl-neck-012.png",
+        "video_url": "media/videos/cf-012.mp4",
+        "confirmed_facts": {
+          "material": "红玛瑙平安扣配足金转运珠（约 0.6g）",
+          "weight_or_size": "平安扣直径 14mm，红绳可抽拉调节",
+          "price_range": "官方价 1280 元",
+          "craft_and_cert": "手工编绳，金珠附材质标签",
+          "target_scene": "春节搭配红色衣服、新年礼赠",
+          "compliance_note": "严格遵守广告法，不得宣传转运招财、百分百保平安、全网第一等迷信或极限词"
+        },
+        "status": "generated",
+        "visible_features": {
+          "dominant_colors": [
+            "深红色",
+            "金属色（偏暖调）",
+            "米白色背景"
+          ],
+          "silhouette_and_shape": [
+            "圆形主饰件",
+            "U形或圆环状的连接结构",
+            "整体呈项链/手绳的佩戴形态"
+          ],
+          "surface_finish": [
+            "深红色部分具有温润的光泽感",
+            "金属色部件表面平滑，有光泽反射"
+          ],
+          "visual_style_tags": [
+            "简约",
+            "节日感"
+          ],
+          "composition_notes": "饰品居于画面中央偏下位置，背景简洁留白。"
+        },
+        "stripped_vision_claims": [],
+        "xhs_titles": [
+          "春节送礼新选择：红玛瑙平安扣手绳项链",
+          "节日氛围拉满！红玛瑙平安扣手绳项链",
+          "新年礼物清单：红玛瑙平安扣手绳项链"
+        ],
+        "xhs_body": "✨节日氛围感拉满的红玛瑙平安扣手绳项链，温润的深红色玛瑙搭配暖调金属，戴上瞬间提升整体造型感！\n\n✅ 已确认参数：平安扣直径14mm，红绳可抽拉调节，足金转运珠约0.6g，官方价1280元。手工编绳工艺，金珠附材质标签，安全有保障。\n\n春节穿红衣、送长辈时，这款项链能轻松搭配节日氛围，既实用又寓意美好。✨\n\n👉 想要更精准的搭配建议？私信我，帮你定制新年礼物方案～",
+        "xhs_tags": [
+          "春节礼物",
+          "红玛瑙项链",
+          "平安扣手绳",
+          "节日穿搭",
+          "新年礼物",
+          "足金饰品",
+          "手工编绳"
+        ],
+        "video_script": [
+          {
+            "scene": 1,
+            "duration_s": 3,
+            "headline": "节日氛围感",
+            "subtitle": "红玛瑙平安扣手绳项链",
+            "voiceover": "春节送礼新选择，温润红玛瑙搭配暖调金属"
+          },
+          {
+            "scene": 2,
+            "duration_s": 3,
+            "headline": "细节特写",
+            "subtitle": "14mm平安扣，可抽拉红绳",
+            "voiceover": "14mm直径，红绳可自由调节，轻松适配不同手腕"
+          },
+          {
+            "scene": 3,
+            "duration_s": 3,
+            "headline": "已确认参数",
+            "subtitle": "足金转运珠 0.6g | 官方价1280元",
+            "voiceover": "足金转运珠约0.6g，官方价1280元，手工编绳工艺，安全有保障"
+          },
+          {
+            "scene": 4,
+            "duration_s": 3,
+            "headline": "节日场景",
+            "subtitle": "春节穿红衣送长辈",
+            "voiceover": "春节穿红衣、送长辈时，这款项链能轻松提升节日氛围"
+          }
+        ],
+        "missing_facts_notes": [
+          "未提供克重、纯度、证书，文案未作相关承诺"
+        ],
+        "audit_warnings": [],
+        "video_meta": {
+          "width": 1080,
+          "height": 1920,
+          "video_codec": "h264",
+          "audio_codec": "aac",
+          "duration_s": 10.79,
+          "size_bytes": 318239
+        },
+        "vision_s": 6.541,
+        "copy_s": 8.701,
+        "render_s": 0.789
+      }
+    ]
+  },
+  "meeting": {
+    "status": "in_development_preview",
+    "items": [
+      {
+        "meeting_id": "mtg-001",
+        "title": "双十二新品上架与小红书排期周会",
+        "meeting_date": "2026-11-30",
+        "input_type": "audio",
+        "case_type": "audio_mixed_missing_due",
+        "participants": [
+          "林琳",
+          "小周",
+          "王总"
+        ],
+        "audio_url": "media/audio/mtg-001.wav",
+        "transcript": "林琳：大家好，今天是11月30日，我们快速对齐一下双十二新品上架和小红书排期。\n王总：目前铂金对戒和红宝石戒指的实拍图已经齐了，我们一致决定把双十二主推款定为星芒铂金对戒。\n林琳：好，那就拍板星芒铂金对戒做主推。小周，你负责在12月2日前完成小红书图文和短视频排期表。\n王总：收到，我来跟进。另外，林琳需要在明天下午五点前完成培育钻戒的合规话术终审。\n林琳：还有一件事，门店展柜的灯光海报也要更新一下，具体哪天完成先待定，到时候再看设计排期。",
+        "extraction_mode": "schema_preview",
+        "extracted": {
+          "summary": "对齐双十二新品上架与小红书内容排期：确定主推款并分配排期表与合规话术终审任务，门店灯光海报截止日待定。",
+          "decisions": [
+            {
+              "decision": "确定双十二主推款为「星芒铂金对戒」",
+              "evidence_quote": "我们一致决定把双十二主推款定为星芒铂金对戒。",
+              "time_s": 5.2
+            }
+          ],
+          "action_items": [
+            {
+              "id": "act-101",
+              "task": "完成小红书图文和短视频排期表",
+              "owner": "小周",
+              "due_text": "12月2日前",
+              "due_date": "2026-12-02",
+              "priority": "高",
+              "evidence_quote": "小周，你负责在12月2日前完成小红书图文和短视频排期表。",
+              "time_s": 11.4
+            },
+            {
+              "id": "act-102",
+              "task": "完成培育钻戒的合规话术终审",
+              "owner": "林琳",
+              "due_text": "明天下午五点前",
+              "due_date": "2026-12-01",
+              "priority": "高",
+              "evidence_quote": "另外，林琳需要在明天下午五点前完成培育钻戒的合规话术终审。",
+              "time_s": 16.8
+            },
+            {
+              "id": "act-103",
+              "task": "更新门店展柜灯光海报",
+              "owner": "[缺失:负责人]",
+              "due_text": "[缺失:截止日期]",
+              "due_date": "",
+              "priority": "中",
+              "evidence_quote": "门店展柜的灯光海报也要更新一下，具体哪天完成先待定，到时候再看设计排期。",
+              "time_s": 21.5
+            }
+          ],
+          "flags": [
+            "MISSING_OWNER",
+            "MISSING_DUE_DATE"
+          ]
+        }
+      },
+      {
+        "meeting_id": "mtg-002",
+        "title": "门店高意向客户试戴与售后复盘会",
+        "meeting_date": "2026-11-30",
+        "input_type": "audio",
+        "case_type": "audio_missing_owner_and_due",
+        "participants": [
+          "林琳",
+          "陈晨",
+          "张店长"
+        ],
+        "audio_url": "media/audio/mtg-002.wav",
+        "transcript": "张店长：我们复盘一下上周门店高意向客户试戴和售后跟进情况。\n林琳：周六下午有三位订婚对戒客户到店试戴，反馈内弧佩戴很舒服，决定以后对戒试戴统一配备免费刻字样例卡片。\n张店长：这个决定很好。陈晨负责在12月1日前把三份高意向客户报价单发给客户确认。\n林琳：另外，珍珠项链搭扣维修的售后话术模板需要整理一份标准版，不过今天先没定由谁来写，截止时间也先空着，下周再认领。",
+        "extraction_mode": "schema_preview",
+        "extracted": {
+          "summary": "复盘门店高意向客户试戴体验与售后流程：拍板试戴配备免费刻字样例卡，并跟进高意向报价单与珍珠维修话术模板。",
+          "decisions": [
+            {
+              "decision": "对戒试戴统一配备免费刻字样例卡片",
+              "evidence_quote": "决定以后对戒试戴统一配备免费刻字样例卡片。",
+              "time_s": 4.1
+            }
+          ],
+          "action_items": [
+            {
+              "id": "act-201",
+              "task": "将三份高意向客户报价单发给客户确认",
+              "owner": "陈晨",
+              "due_text": "12月1日前",
+              "due_date": "2026-12-01",
+              "priority": "高",
+              "evidence_quote": "陈晨负责在12月1日前把三份高意向客户报价单发给客户确认。",
+              "time_s": 8.0
+            },
+            {
+              "id": "act-202",
+              "task": "整理珍珠项链搭扣维修的标准版售后话术模板",
+              "owner": "[缺失:负责人]",
+              "due_text": "[缺失:截止日期]",
+              "due_date": "",
+              "priority": "中",
+              "evidence_quote": "不过今天先没定由谁来写，截止时间也先空着，下周再认领。",
+              "time_s": 10.6
+            }
+          ],
+          "flags": [
+            "MISSING_OWNER",
+            "MISSING_DUE_DATE"
+          ]
+        }
+      },
+      {
+        "meeting_id": "mtg-003",
+        "title": "春节限定红玛瑙系列定价与备货评审",
+        "meeting_date": "2026-11-30",
+        "input_type": "text",
+        "case_type": "standard_complete",
+        "participants": [
+          "王总",
+          "林琳",
+          "李采购",
+          "小周"
+        ],
+        "audio_url": "",
+        "transcript": "会议时间：2026-11-30，参会人：王总、林琳、李采购、小周。\n王总：今天确认春节红玛瑙平安扣手绳的正式售价和首批备货量。\n李采购：目前足金转运珠和红玛瑙原料已锁价，首批可以生产300条，成本可控。\n王总：好，大家一致决策两点：第一，官方零售价定为1280元；第二，首批备货300条，不追加预售。\n李采购负责在12月3日前向工厂下达300条正式生产订单。\n林琳负责在12月2日前核对所有质检标签和防迷信合规文案模板。\n小周负责在12月5日前准备好3条春节红玛瑙短视频初稿供审核。",
+        "extraction_mode": "schema_preview",
+        "extracted": {
+          "summary": "春节红玛瑙平安扣手绳定价与首批备货评审：拍板零售价 1280 元、首批 300 条不追加预售，三项下游任务责任人与截止日均明确。",
+          "decisions": [
+            {
+              "decision": "官方零售价定为 1280 元",
+              "evidence_quote": "第一，官方零售价定为1280元；"
+            },
+            {
+              "decision": "首批备货 300 条，不追加预售",
+              "evidence_quote": "第二，首批备货300条，不追加预售。"
+            }
+          ],
+          "action_items": [
+            {
+              "id": "act-301",
+              "task": "向工厂下达 300 条正式生产订单",
+              "owner": "李采购",
+              "due_text": "12月3日前",
+              "due_date": "2026-12-03",
+              "priority": "高",
+              "evidence_quote": "李采购负责在12月3日前向工厂下达300条正式生产订单。"
+            },
+            {
+              "id": "act-302",
+              "task": "核对所有质检标签和防迷信合规文案模板",
+              "owner": "林琳",
+              "due_text": "12月2日前",
+              "due_date": "2026-12-02",
+              "priority": "高",
+              "evidence_quote": "林琳负责在12月2日前核对所有质检标签和防迷信合规文案模板。"
+            },
+            {
+              "id": "act-303",
+              "task": "准备 3 条春节红玛瑙短视频初稿供审核",
+              "owner": "小周",
+              "due_text": "12月5日前",
+              "due_date": "2026-12-05",
+              "priority": "中",
+              "evidence_quote": "小周负责在12月5日前准备好3条春节红玛瑙短视频初稿供审核。"
+            }
+          ],
+          "flags": []
+        }
+      },
+      {
+        "meeting_id": "mtg-004",
+        "title": "AI 自动化工作流二期需求头脑风暴",
+        "meeting_date": "2026-11-30",
+        "input_type": "text",
+        "case_type": "missing_decision_and_fields",
+        "participants": [
+          "侯勤博",
+          "林琳",
+          "小周"
+        ],
+        "audio_url": "",
+        "transcript": "会议时间：2026-11-30，参会人：侯勤博、林琳、小周。\n林琳：今天纯粹做二期思路发散，先不拍板任何方案，也不急着定上线日期。\n小周：我们在小红书发完视频后，如果能自动把私信咨询同步进 JewelryCRM 会很省事，但平台接口限制还没调研清楚。\n侯勤博：是的，平台合规红线不能碰，我们可以先调研一下官方企业号有没有合规的留资表单接口，另外也讨论了要不要给视频模板加语音配音。\n总结一下今天的待跟进事项：第一，需要调研小红书官方留资组件的合规接入方式（还没定谁负责，时间待定）；第二，对比两款开源中文配音工具的音质效果（负责人未定，先不设截止日期）。今天没有形成正式决策，下次评审会再定。",
+        "extraction_mode": "schema_preview",
+        "extracted": {
+          "summary": "AI 自动化二期头脑风暴：探讨小红书企业号合规留资与开源配音工具；会议明确不拍板，保留无决策标记及待认领调研项。",
+          "decisions": [],
+          "action_items": [
+            {
+              "id": "act-401",
+              "task": "调研小红书官方留资组件的合规接入方式",
+              "owner": "[缺失:负责人]",
+              "due_text": "[缺失:截止日期]",
+              "due_date": "",
+              "priority": "中",
+              "evidence_quote": "第一，需要调研小红书官方留资组件的合规接入方式（还没定谁负责，时间待定）；"
+            },
+            {
+              "id": "act-402",
+              "task": "对比两款开源中文配音工具的音质效果",
+              "owner": "[缺失:负责人]",
+              "due_text": "[缺失:截止日期]",
+              "due_date": "",
+              "priority": "低",
+              "evidence_quote": "第二，对比两款开源中文配音工具的音质效果（负责人未定，先不设截止日期）。"
+            }
+          ],
+          "flags": [
+            "MISSING_DECISION",
+            "MISSING_OWNER",
+            "MISSING_DUE_DATE"
+          ]
+        }
+      },
+      {
+        "meeting_id": "mtg-005",
+        "title": "培育钻石合规话术与证书对齐会",
+        "meeting_date": "2026-11-30",
+        "input_type": "text",
+        "case_type": "vague_due_date",
+        "participants": [
+          "法务赵敏",
+          "林琳",
+          "小周"
+        ],
+        "audio_url": "",
+        "transcript": "会议时间：2026-11-30，参会人：法务赵敏、林琳、小周。\n法务赵敏：近期平台对钻石类目巡查变严，今天确定一条硬性规则：所有实验室培育钻石笔记必须在正文前两行明确写清“培育钻石”，禁止使用“绝对保值”“天然顶级无瑕”等极限词。\n林琳：同意，这条规则今天正式拍板生效，同步更新进 ContentFlow 的自动审计词表。\n法务赵敏：小周负责把过去一个月的培育钻旧草稿全部自查一遍，尽量尽快完成吧，先不卡死具体日期。\n林琳：另外需要把 IGI 证书核验截图放进销售知识库，这个让陈晨还是小周做待会再确认，有空再补上。",
+        "extraction_mode": "schema_preview",
+        "extracted": {
+          "summary": "培育钻石合规话术与证书对齐：拍板正文前两行标明培育钻石并禁用极限词，并捕获模糊截止日与待定负责人风险项。",
+          "decisions": [
+            {
+              "decision": "所有培育钻石笔记前两行须标明「培育钻石」，禁用极限词并同步更新 ContentFlow 审计词表",
+              "evidence_quote": "所有实验室培育钻石笔记必须在正文前两行明确写清“培育钻石”，禁止使用“绝对保值”“天然顶级无瑕”等极限词。"
+            }
+          ],
+          "action_items": [
+            {
+              "id": "act-501",
+              "task": "自查过去一个月的培育钻旧草稿",
+              "owner": "小周",
+              "due_text": "[缺失:截止日期]（原文：尽量尽快完成）",
+              "due_date": "",
+              "priority": "高",
+              "evidence_quote": "小周负责把过去一个月的培育钻旧草稿全部自查一遍，尽量尽快完成吧，先不卡死具体日期。"
+            },
+            {
+              "id": "act-502",
+              "task": "将 IGI 证书核验截图放进销售知识库",
+              "owner": "[缺失:负责人]（陈晨/小周待确认）",
+              "due_text": "[缺失:截止日期]（原文：有空再补上）",
+              "due_date": "",
+              "priority": "中",
+              "evidence_quote": "这个让陈晨还是小周做待会再确认，有空再补上。"
+            }
+          ],
+          "flags": [
+            "VAGUE_DUE_DATE",
+            "MISSING_OWNER"
+          ]
+        }
+      },
+      {
+        "meeting_id": "mtg-006",
+        "title": "VIP 定制对戒紧急交付协调会",
+        "meeting_date": "2026-11-28",
+        "input_type": "text",
+        "case_type": "overdue_and_due_soon",
+        "participants": [
+          "张店长",
+          "工艺师老周",
+          "陈晨"
+        ],
+        "audio_url": "",
+        "transcript": "会议时间：2026-11-28，参会人：张店长、工艺师老周、陈晨。\n张店长：VIP客户订婚对戒要求下周三前取货，今天决定开启加急工单通道，免收客户加急费。\n工艺师老周：我负责在2026-11-29前完成PT950对戒内弧刻字和抛光质检。\n陈晨：我负责在2026-12-01前把NGTC证书扫描件和到店试戴确认短信发给客户。\n张店长：另外礼盒丝带定制要确认库存，这个我来跟进，在2026-11-30前确认完毕。",
+        "extraction_mode": "schema_preview",
+        "extracted": {
+          "summary": "VIP 定制对戒紧急交付协调会：决定开启免加急费绿色通道，包含已逾期与当日到期的高优交付任务。",
+          "decisions": [
+            {
+              "decision": "开启 VIP 订婚对戒加急工单通道，免收客户加急费",
+              "evidence_quote": "今天决定开启加急工单通道，免收客户加急费。"
+            }
+          ],
+          "action_items": [
+            {
+              "id": "act-601",
+              "task": "完成 PT950 对戒内弧刻字和抛光质检",
+              "owner": "工艺师老周",
+              "due_text": "2026-11-29前",
+              "due_date": "2026-11-29",
+              "priority": "高",
+              "overdue": true,
+              "evidence_quote": "我负责在2026-11-29前完成PT950对戒内弧刻字和抛光质检。"
+            },
+            {
+              "id": "act-602",
+              "task": "确认礼盒丝带定制库存",
+              "owner": "张店长",
+              "due_text": "2026-11-30前",
+              "due_date": "2026-11-30",
+              "priority": "中",
+              "overdue": true,
+              "evidence_quote": "另外礼盒丝带定制要确认库存，这个我来跟进，在2026-11-30前确认完毕。"
+            },
+            {
+              "id": "act-603",
+              "task": "将 NGTC 证书扫描件和到店试戴确认短信发给客户",
+              "owner": "陈晨",
+              "due_text": "2026-12-01前",
+              "due_date": "2026-12-01",
+              "priority": "高",
+              "due_soon": true,
+              "evidence_quote": "我负责在2026-12-01前把NGTC证书扫描件和到店试戴确认短信发给客户。"
+            }
+          ],
+          "flags": [
+            "OVERDUE_TASKS"
+          ]
+        }
+      }
+    ]
+  }
+}
