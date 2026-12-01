@@ -9,6 +9,7 @@
     "dev:sync": "python3 scripts/sync_data.py && vite",
     "build": "tsc -b && vite build",
     "build:sync": "python3 scripts/sync_data.py && tsc -b && vite build",
+    "deploy": "npm run build:sync && bash scripts/deploy_pages.sh",
     "preview": "vite preview --port 4173"
   },
   "dependencies": {

@@ -1,5 +1,7 @@
 # ATELIER AI · 珠宝商业自动化作品集指挥舱
 
+> **在线体验地址（GitHub Pages）：** https://qunamul-hou.github.io/Jewelry-AI-Portfolio/
+
 面向 `JewelryCRM-AI`、`ContentFlow-AI` 与 `MeetingFlow-AI` 的统一高定展示门户与实机联动控制台。零侵入现有三个项目的 P0 代码与单测基线。
 
 ## 采用的高星开源技术栈
